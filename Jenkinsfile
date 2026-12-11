@@ -19,7 +19,7 @@ pipeline {
         }
         stage('Test') {
             steps {
-                sh '.venv/bin/python -m pytest -q || true'
+                sh '.venv/bin/python -m pytest -q'
             }
         }
     }
