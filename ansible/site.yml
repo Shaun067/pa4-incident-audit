@@ -46,7 +46,7 @@
       ansible.builtin.shell:
         cmd: nohup python3 server.py > linkwatch.out 2>&1 &
         chdir: "{{ app_dir }}"
-        creates: /tmp/linkwatch.out
+        creates: "{{ app_dir }}/linkwatch.out"
 
     - name: Check that linkwatch answers with the seed
       ansible.builtin.uri:
