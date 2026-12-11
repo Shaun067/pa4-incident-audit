@@ -57,7 +57,7 @@ def summarize(records):
         "devices": len(records),
         "up": len(up),
         "down": down,
-        "uptime_percent": uptime_percent(len(records), len(up)),
+        "uptime_percent": uptime_percent(len(up), len(records)),
         "avg_latency_ms": avg,
     }
 
